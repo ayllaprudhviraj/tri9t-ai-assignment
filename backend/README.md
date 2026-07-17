@@ -98,7 +98,7 @@ To run all unit tests (PDF parsing, version comparison, Pydantic validation, LLM
 python -m pytest
 ```
 
-### 2. Run Integration Verification
+### 3. Run Integration Verification
 To run the end-to-end flow showing ingestion of Version 1, creating a selection, generating QA cases, ingesting Version 2, and checking staleness:
 ```bash
 $env:PYTHONPATH="."
