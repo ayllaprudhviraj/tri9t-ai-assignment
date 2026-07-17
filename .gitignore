@@ -1,0 +1,24 @@
+# Credentials
+.env
+
+# Database
+*.db
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Project Temp/Data
+backend/data/temp/
+backend/data/qa_selections/
